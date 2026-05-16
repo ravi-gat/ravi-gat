@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ravi Kumar 👋
 
-<!--
-**ravi-gat/ravi-gat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer | IEEE Intern | 500+ LeetCode
 
-Here are some ideas to get you started:
+🔭 Building AI-powered systems  
+🧠 Machine Learning | NLP | Deep Learning  
+💻 Python | TensorFlow | FastAPI | SQL  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+🚀 AI Skill Gap Analyzer  
+🧠 Multi-Cancer Detection Platform  
+🔐 AI-Powered Network Intrusion Detection System  
+📊 AI Virtual CFO  
+
+## Skills
+
+Python | Machine Learning | Deep Learning | NLP | TensorFlow | PyTorch | FastAPI | Git
+
+## Connect with me
+
+LinkedIn: linkedin.com/in/ravikumar09  
+LeetCode: leetcode.com/u/Raviku_mar09/  
