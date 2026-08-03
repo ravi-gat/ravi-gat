@@ -1,9 +1,10 @@
-<div align="center">
 ╔══════════════════════════════════════════════╗
            RAVI KUMAR G
  AI Engineer | Machine Learning | GenAI
  Building AI Products That Solve Real Problems
 ╚══════════════════════════════════════════════╝
+<div align="center">
+
 # 👋 Hi, I'm Ravi Kumar G
 
 ### AI & Machine Learning Engineer | Building AI-powered Products
