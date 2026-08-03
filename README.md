@@ -3,6 +3,11 @@
 # 👋 Hi, I'm Ravi Kumar G
 
 ### AI & Machine Learning Engineer | Building AI-powered Products
+╔══════════════════════════════════════════════╗
+           RAVI KUMAR G
+ AI Engineer | Machine Learning | GenAI
+ Building AI Products That Solve Real Problems
+╚══════════════════════════════════════════════╝
 
 <p>
 <a href="https://github.com/ravi-gat">
@@ -115,21 +120,15 @@ AI-powered financial intelligence platform helping businesses analyze financial 
 
 ---
 
-# 📊 GitHub Statistics
+## 📚 Currently Learning
 
-<p align="center">
+- Large Language Models (LLMs)
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Kubernetes
+- System Design
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ravi-gat&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravi-gat&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ravi-gat&theme=tokyonight"/>
-
-</p>
 
 ---
 
