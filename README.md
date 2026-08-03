@@ -1,13 +1,13 @@
 <div align="center">
-
-# 👋 Hi, I'm Ravi Kumar G
-
-### AI & Machine Learning Engineer | Building AI-powered Products
 ╔══════════════════════════════════════════════╗
            RAVI KUMAR G
  AI Engineer | Machine Learning | GenAI
  Building AI Products That Solve Real Problems
 ╚══════════════════════════════════════════════╝
+# 👋 Hi, I'm Ravi Kumar G
+
+### AI & Machine Learning Engineer | Building AI-powered Products
+
 
 <p>
 <a href="https://github.com/ravi-gat">
