@@ -130,7 +130,7 @@ AI-powered financial intelligence platform helping businesses analyze financial 
 
 # 🏆 Achievements
 
-🏅 969+ LeetCode Problems Solved
+🏅 1100+ LeetCode Problems Solved
 
 🥇 Top 10 Finalist — Ideathon
 
